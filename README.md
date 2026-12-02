@@ -56,7 +56,7 @@ Rating: 3/5
 
 Leaderboard completion time: 8m30s
 
-### Day 24: Blizzard Basin
+### [Day 24: Blizzard Basin](https://adventofcode.com/2022/day/24)
 
 TODO
 
@@ -72,7 +72,7 @@ Rating: 4/5
 
 Leaderboard completion time: 24m43s
 
-### Day 22: Monkey Map
+### [Day 22: Monkey Map](https://adventofcode.com/2022/day/22)
 
 TODO
 
@@ -100,7 +100,7 @@ Rating: 3/5
 
 Leaderboard completion time: 21m14s
 
-### Day 19: Not Enough Minerals
+### [Day 19: Not Enough Minerals](https://adventofcode.com/2022/day/19)
 
 TODO
 
@@ -124,13 +124,13 @@ Rating: 4/5
 
 Leaderboard completion time: 12m29s
 
-### Day 17: Pyroclastic Flow
+### [Day 17: Pyroclastic Flow](https://adventofcode.com/2022/day/17)
 
 TODO
 
 Leaderboard completion time: 40m48s
 
-### Day 16: Proboscidea Volcanium
+### [Day 16: Proboscidea Volcanium](https://adventofcode.com/2022/day/16)
 
 TODO
 

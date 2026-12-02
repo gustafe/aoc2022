@@ -1,6 +1,6 @@
 =pod
 
-=head3 Day 16: Proboscidea Volcanium
+=head3 L<Day 16: Proboscidea Volcanium|https://adventofcode.com/2022/day/16>
 
 =encoding utf8
 

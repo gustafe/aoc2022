@@ -7,7 +7,7 @@
 
 =pod
 
-=head3 Day 24: Blizzard Basin
+=head3 L<Day 24: Blizzard Basin|https://adventofcode.com/2022/day/24>
 
 =encoding utf8
 
